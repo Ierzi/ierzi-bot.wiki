@@ -9,3 +9,15 @@
 * !divorce: If your relationship doesn't work out, you can also divorce your partner. 
 <img width="509" height="289" alt="image" src="https://github.com/user-attachments/assets/4a1615d4-eef7-4493-b73b-5cafa896de2a" />
 
+* !forcemarry and !forcedivorce: Basically the same thing but only I, the owner, can force the marriage or a divorce between 2 ppl.
+<img width="629" height="352" alt="image" src="https://github.com/user-attachments/assets/79642436-28a4-482e-9743-f2e7efd0f2a8" />
+
+* !marriagestatus: Check who you are married to.
+<img width="458" height="325" alt="image" src="https://github.com/user-attachments/assets/413d485e-c8d6-4d07-81b2-7194042f610e" />
+
+# Reactions Commands
+* !cuddle: Cuddle with someone.
+<img width="339" height="148" alt="image" src="https://github.com/user-attachments/assets/74b4af87-51c9-4f1a-bd63-0b779d6c3725" />
+
+
+
