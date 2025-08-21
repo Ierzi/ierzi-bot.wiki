@@ -19,5 +19,14 @@
 * !cuddle: Cuddle with someone.
 <img width="339" height="148" alt="image" src="https://github.com/user-attachments/assets/74b4af87-51c9-4f1a-bd63-0b779d6c3725" />
 
+* !kiss: Kiss someone.
+<img width="334" height="118" alt="image" src="https://github.com/user-attachments/assets/38a3669e-3461-43cf-b65a-75f25c643999" />
+
+* !hug: Hug someone.
+<img width="337" height="123" alt="image" src="https://github.com/user-attachments/assets/a30ae28d-4cc0-42a5-9c5b-b97149178a55" />
+
+* !slap: Slap someone.
+<img width="349" height="128" alt="image" src="https://github.com/user-attachments/assets/c585bcd2-3546-420a-8028-71eee7b56b74" />
+
 
 
