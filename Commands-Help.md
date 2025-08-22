@@ -1,5 +1,5 @@
 # AI Commands
-* !aiask: Ask something to the AI (currently using gpt-5-mini, but planning on adding more model options soon)
+* !aiask: Ask something to the AI (currently using gpt-5-mini, but planning on adding more models soon)
 <img width="369" height="168" alt="Capture d'écran 2025-08-21 103247" src="https://github.com/user-attachments/assets/f5475604-01d0-4e24-af02-046f51a9d148" />
 
 # Marriage Commands
@@ -28,5 +28,18 @@
 * !slap: Slap someone.
 <img width="349" height="128" alt="image" src="https://github.com/user-attachments/assets/c585bcd2-3546-420a-8028-71eee7b56b74" />
 
+# Fun Commands
+* !2ball: I'm tired of 8ball having way too many useless options where it's a yes/no question. 2ball fixes that.
+<img width="338" height="127" alt="image" src="https://github.com/user-attachments/assets/043bec47-bcd0-4c91-8834-755b315c92e5" />
 
+* !istrans: Basically 2ball but trans-themed and rigged for some people.
+<img width="436" height="129" alt="image" src="https://github.com/user-attachments/assets/231585cb-2c9a-43db-98b1-0905de32b48b" />
 
+* !isrich: Same as istrans but rich-themed.
+<img width="483" height="185" alt="image" src="https://github.com/user-attachments/assets/43a60eb6-ced5-46fc-96b1-a1b4511be8f4" />
+
+* !hello: Says hello. Just my command to check if the bot is alive. (this doesn't need an image lmao)
+
+* !d20: Dice 20. Rolls a number between 1 and 20. (this doesn't need an image too)
+
+* !coinflip: Flip a coin. (no way)
