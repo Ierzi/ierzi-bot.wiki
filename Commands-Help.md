@@ -43,3 +43,11 @@
 * !d20: Dice 20. Rolls a number between 1 and 20. (this doesn't need an image too)
 
 * !coinflip: Flip a coin. (no way)
+
+* !guessnumber: Guess a number between 0 and 10,000.
+
+* !define: Find a definition of a word.
+<img width="1165" height="530" alt="image" src="https://github.com/user-attachments/assets/07d26dcc-2e99-474b-8e37-0defcd14bac1" />
+
+* !ud: Same as define, but on Urban Dictionary.
+<img width="1211" height="245" alt="image" src="https://github.com/user-attachments/assets/c1879925-c374-4840-b673-e588e7285c2b" />
